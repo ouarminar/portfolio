@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -19,19 +20,19 @@
 <body>
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:text-blue-800 dark:focus:text-blue-300">
         Ga naar de inhoud
     </a>
 
     <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
             <a href="index.html" class="flex items-center">
-                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain dark:rounded-lg dark:bg-[#EFFFC8]">
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
                 class="cursor-pointer rounded-lg border px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="md:ml-auto hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg font-bold achtergrond-roos">Home</a></li>
@@ -49,6 +50,8 @@
                     <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop"
+                class="cursor-pointer rounded-lg border px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
         </header>
 
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
@@ -57,9 +60,8 @@
 
                 <section class="flex flex-col gap-6">
                     <h1 class="text-2xl font-bold md:text-4xl">Student Systeem- en Netwerkbeheer</h1>
-                    <p class="max-w-2xl">Ik ben Rachid Ouarmina, student aan AP Hogeschool. Voor het vak Webtechnologie
-                        zet ik
-                        ontwerpen om in duidelijke websites voor telefoon, tablet en laptop.</p>
+                    <p class="max-w-2xl">Ik ben Rachid Ouarmina, student Systeem- en Netwerkbeheer aan AP Hogeschool. Deze website maakte ik
+                        voor het vak Webtechnologie. Je vindt hier projecten uit mijn opleiding. Ik zoek ook een stage.</p>
                     <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
                         <a href="portofolio.html"
                             class="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 font-bold achtergrond-zwart">
@@ -137,19 +139,29 @@
                 </section>
 
                 <section class="flex flex-col gap-4">
-                    <h2 class="text-2xl font-bold">Wat ik doe</h2>
+                    <h2 class="text-2xl font-bold">Wat ik leer</h2>
+                    <p class="max-w-2xl">Ik zit in mijn eerste jaar. Dit kan ik dus nog niet allemaal perfect. Het is
+                        wat ik nu oefen in de lessen, en waar ik elke week beter in word.</p>
                     <ul class="border-b">
                         <li class="flex flex-col gap-2 border-t py-4 sm:flex-row sm:items-center sm:gap-6">
-                            <h3 class="text-xl font-bold sm:w-48">Websites bouwen</h3>
-                            <p class="text-sm">Responsieve websites in HTML en Tailwind CSS.</p>
+                            <h3 class="text-xl font-bold sm:w-48">Netwerken</h3>
+                            <p class="text-sm">In Datacom &amp; Netwerken leer ik hoe een netwerk in elkaar zit, van kabels en switches tot IP-adressen. Ik bouw netwerken in Cisco Packet Tracer en kijk met Wireshark welk verkeer er echt over het netwerk gaat.</p>
                         </li>
                         <li class="flex flex-col gap-2 border-t py-4 sm:flex-row sm:items-center sm:gap-6">
-                            <h3 class="text-xl font-bold sm:w-48">Webdesign</h3>
-                            <p class="text-sm">Van wireframe naar een werkend ontwerp.</p>
+                            <h3 class="text-xl font-bold sm:w-48">Linux</h3>
+                            <p class="text-sm">In Besturingssystemen werk ik met Linux. Ik installeer het systeem zelf, werk vooral in de terminal en leer hoe het bestandssysteem in elkaar zit. Er zijn veel commando's. Het doel is dat ik begrijp wat elk commando doet, en het niet gewoon overtyp.</p>
                         </li>
                         <li class="flex flex-col gap-2 border-t py-4 sm:flex-row sm:items-center sm:gap-6">
-                            <h3 class="text-xl font-bold sm:w-48">Onderhoud</h3>
-                            <p class="text-sm">Aanpassingen en updates voor bestaande sites.</p>
+                            <h3 class="text-xl font-bold sm:w-48">Windows Server</h3>
+                            <p class="text-sm">In Serverbeheer werk ik met Windows Server en Windows-clients. Ik installeer en configureer een server, maak gebruikers en instellingen aan, verwijder ze weer en controleer of alles werkt. Zo zie ik hoe een bedrijf zijn computers vanaf één server beheert.</p>
+                        </li>
+                        <li class="flex flex-col gap-2 border-t py-4 sm:flex-row sm:items-center sm:gap-6">
+                            <h3 class="text-xl font-bold sm:w-48">Scripting</h3>
+                            <p class="text-sm">Scripting vind ik interessant, omdat je er veel werk mee uitspaart. In Python ken ik de basis, zoals lussen, lijsten en dictionaries. Nu leren we PowerShell, de taal die beheerders in Windows gebruiken. Wat je tien keer met de hand doet, doet een script in één keer.</p>
+                        </li>
+                        <li class="flex flex-col gap-2 border-t py-4 sm:flex-row sm:items-center sm:gap-6">
+                            <h3 class="text-xl font-bold sm:w-48">Websites</h3>
+                            <p class="text-sm">Deze site bouwde ik voor het vak Webtechnologie, in HTML, Tailwind CSS en een beetje JavaScript. Ik leerde ook hoe een site online komt via GitHub en Netlify.</p>
                         </li>
                     </ul>
                 </section>
@@ -160,24 +172,10 @@
                 <img src="images/professionele-foto.webp" alt="Portretfoto van Rachid Ouarmina" width="320" height="547"
                     class="size-40 rounded-full object-cover">
                 <h2 class="text-2xl font-bold">Over mij</h2>
-                <p class="text-sm">Ik studeer Systeem- en Netwerkbeheer en voor het vak Webtechnologie bouw ik websites
-                    in
-                    HTML en Tailwind CSS.</p>
+                <p class="text-sm">Ik studeer Systeem- en Netwerkbeheer aan AP Hogeschool. Ik heb nu een basis in netwerken, Linux,
+                    Windows Server en scripting, en ik bouw daar elke week op verder. Het graduaat duurt twee jaar en
+                    eindigt met een stage. Daarvoor zoek ik nu een plek.</p>
                 <a href="contact.html" class="text-sm underline">Maak kennis</a>
-                <div class="grid w-full grid-cols-3 gap-2 lg:grid-cols-1">
-                    <div class="rounded-lg p-3 achtergrond-beige">
-                        <p class="text-2xl font-bold">06</p>
-                        <p class="text-sm">Projecten</p>
-                    </div>
-                    <div class="rounded-lg p-3 achtergrond-beige">
-                        <p class="text-2xl font-bold">01</p>
-                        <p class="text-sm">Jaren ervaring</p>
-                    </div>
-                    <div class="rounded-lg p-3 achtergrond-beige">
-                        <p class="text-2xl font-bold">05</p>
-                        <p class="text-sm">Talen</p>
-                    </div>
-                </div>
             </aside>
 
         </div>
@@ -200,20 +198,22 @@
             <div class="grid grid-cols-1 gap-8 border-t pt-4 sm:grid-cols-3">
                 <div>
                     <p class="font-bold">Rachid Ouarmina</p>
-                    <p class="text-sm">Websites die werken op elk scherm.</p>
+                    <p class="text-sm">Student Systeem- en Netwerkbeheer aan AP Hogeschool.</p>
                 </div>
                 <nav aria-label="Footermenu">
                     <h2 class="mb-2 text-sm">Pagina's</h2>
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html" class="underline">Home</a></li>
                         <li><a href="portofolio.html" class="underline">Portfolio</a></li>
-                        <li><a href="project-webwiz.html" class="underline">Project</a></li>
                         <li><a href="contact.html" class="underline">Contact</a></li>
                     </ul>
                 </nav>
                 <div>
-                    <h2 class="mb-2 text-sm">Contact</h2>
-                    <p><a href="mailto:ouarminarachid@gmail.com" class="underline">ouarminarachid@gmail.com</a></p>
+                    <h2 class="mb-2 text-sm">Projecten</h2>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="project-webwiz.html" class="underline">Bekabelingsplan voor Webwiz</a></li>
+                        <li><a href="project-netbuild-3d.html" class="underline">NetBuild 3D</a></li>
+                    </ul>
                 </div>
             </div>
 

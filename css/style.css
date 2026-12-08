@@ -24,3 +24,19 @@ body {
     background-color: var(--beige);
     color: var(--zwart);
 }
+
+/* donkere modus: zwart en beige wisselen om, roos blijft */
+html.dark body {
+    background-color: var(--zwart);
+    color: var(--beige);
+}
+
+html.dark .achtergrond-zwart {
+    background-color: var(--beige);
+    color: var(--zwart);
+}
+
+html.dark .achtergrond-beige {
+    background-color: var(--zwart);
+    color: var(--beige);
+}

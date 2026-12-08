@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <script defer src="js/portofolio.js"></script>
@@ -20,19 +21,19 @@
 <body>
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:text-blue-800 dark:focus:text-blue-300">
         Ga naar de inhoud
     </a>
 
     <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
             <a href="index.html" class="flex items-center">
-                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain dark:rounded-lg dark:bg-[#EFFFC8]">
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
                 class="cursor-pointer rounded-lg border px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="md:ml-auto hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:underline">Home</a></li>
                     <li class="group relative">
@@ -50,6 +51,8 @@
                     <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop"
+                class="cursor-pointer rounded-lg border px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
         </header>
 
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
@@ -71,6 +74,15 @@
 
             <aside class="flex flex-col gap-6 rounded-lg p-4 achtergrond-roos">
 
+                <div class="flex flex-col items-start gap-2 border-b pb-4">
+                    <h2 class="text-sm font-bold uppercase">Stage gezocht</h2>
+                    <p class="text-sm">Ik zoek een stage binnen mijn opleiding in systeem- en netwerkbeheer.</p>
+                    <a href="contact.html"
+                        class="inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-bold achtergrond-zwart">
+                        Neem contact op
+                    </a>
+                </div>
+
                 <div class="flex flex-col gap-2">
                     <h2 class="text-sm font-bold">Vaardigheden</h2>
                     <ul class="flex flex-wrap gap-2">
@@ -89,15 +101,6 @@
                         <li class="rounded-full border px-4 py-1 text-sm">Netlify</li>
                         <li class="rounded-full border px-4 py-1 text-sm">Tailwind CSS</li>
                     </ul>
-                </div>
-
-                <div class="flex flex-col items-start gap-2 border-t pt-4">
-                    <h2 class="text-sm font-bold">Stage gezocht</h2>
-                    <p class="text-sm">Ik zoek een stage binnen mijn opleiding in systeem- en netwerkbeheer.</p>
-                    <a href="contact.html"
-                        class="inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-bold achtergrond-zwart">
-                        Neem contact op
-                    </a>
                 </div>
 
             </aside>
@@ -122,20 +125,22 @@
             <div class="grid grid-cols-1 gap-8 border-t pt-4 sm:grid-cols-3">
                 <div>
                     <p class="font-bold">Rachid Ouarmina</p>
-                    <p class="text-sm">Websites die werken op elk scherm.</p>
+                    <p class="text-sm">Student Systeem- en Netwerkbeheer aan AP Hogeschool.</p>
                 </div>
                 <nav aria-label="Footermenu">
                     <h2 class="mb-2 text-sm">Pagina's</h2>
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html" class="underline">Home</a></li>
                         <li><a href="portofolio.html" class="underline">Portfolio</a></li>
-                        <li><a href="project-webwiz.html" class="underline">Project</a></li>
                         <li><a href="contact.html" class="underline">Contact</a></li>
                     </ul>
                 </nav>
                 <div>
-                    <h2 class="mb-2 text-sm">Contact</h2>
-                    <p><a href="mailto:ouarminarachid@gmail.com" class="underline">ouarminarachid@gmail.com</a></p>
+                    <h2 class="mb-2 text-sm">Projecten</h2>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="project-webwiz.html" class="underline">Bekabelingsplan voor Webwiz</a></li>
+                        <li><a href="project-netbuild-3d.html" class="underline">NetBuild 3D</a></li>
+                    </ul>
                 </div>
             </div>
 

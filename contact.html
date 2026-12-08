@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
     <script defer src="js/menu.js"></script>
+    <script defer src="js/dark-mode.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -24,26 +25,26 @@
 <body>
 
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white dark:focus:bg-gray-900 focus:px-4 focus:py-2 focus:text-blue-800 dark:focus:text-blue-300">
         Ga naar de inhoud
     </a>
 
     <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
-            <a href="index.html" class="flex items-center focus-visible:outline-2 focus-visible:outline-blue-700">
-                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
+            <a href="index.html" class="flex items-center focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain dark:rounded-lg dark:bg-[#EFFFC8]">
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
                 class="cursor-pointer rounded-lg border px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
-            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+            <nav aria-label="Hoofdmenu" class="md:ml-auto hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html"
-                            class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700">Home</a>
+                            class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Home</a>
                     </li>
                     <li class="group relative">
                         <a href="portofolio.html"
-                            class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700">Portfolio</a>
+                            class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Portfolio</a>
                         <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
                             <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
                             <li><a href="project-netbuild-3d.html" class="block rounded-lg px-3 py-2 hover:underline">NetBuild 3D</a></li>
@@ -54,10 +55,12 @@
                         </ul>
                     </li>
                     <li><a href="contact.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg font-bold achtergrond-roos focus-visible:outline-2 focus-visible:outline-blue-700">Contact</a>
+                            class="block px-3 py-2 rounded-lg font-bold achtergrond-roos focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Contact</a>
                     </li>
                 </ul>
             </nav>
+            <button type="button" id="modus-knop"
+                class="cursor-pointer rounded-lg border px-3 py-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Donkere modus</button>
         </header>
 
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
@@ -77,19 +80,19 @@
                             <legend class="font-semibold">Waar gaat het over?</legend>
                             <div class="mt-2 flex flex-wrap gap-4">
                                 <div class="flex items-center gap-2">
-                                    <input type="radio" id="onderwerp-website" name="onderwerp" value="website" checked
+                                    <input type="radio" id="onderwerp-stage" name="onderwerp" value="stage" checked
                                         class="size-5 accent-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                                    <label for="onderwerp-website">Website</label>
+                                    <label for="onderwerp-stage">Stage</label>
                                 </div>
                                 <div class="flex items-center gap-2">
-                                    <input type="radio" id="onderwerp-webshop" name="onderwerp" value="webshop"
+                                    <input type="radio" id="onderwerp-project" name="onderwerp" value="project"
                                         class="size-5 accent-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                                    <label for="onderwerp-webshop">Webshop</label>
+                                    <label for="onderwerp-project">Vraag over een project</label>
                                 </div>
                                 <div class="flex items-center gap-2">
-                                    <input type="radio" id="onderwerp-applicatie" name="onderwerp" value="applicatie"
+                                    <input type="radio" id="onderwerp-vraag" name="onderwerp" value="vraag"
                                         class="size-5 accent-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
-                                    <label for="onderwerp-applicatie">Applicatie</label>
+                                    <label for="onderwerp-vraag">Algemene vraag</label>
                                 </div>
                                 <div class="flex items-center gap-2">
                                     <input type="radio" id="onderwerp-iets-anders" name="onderwerp" value="iets-anders"
@@ -155,7 +158,7 @@
                     </div>
                 </dl>
                 <h2 class="mt-12 font-bold">Hier vind je me</h2>
-                <div id="kaart" class="relative z-0 mt-2 h-64 rounded-lg"></div>
+                <div id="kaart" class="relative z-0 mt-2 h-96 rounded-lg"></div>
             </aside>
 
         </div>
@@ -164,7 +167,7 @@
             <section class="flex flex-col items-start gap-4">
                 <h2 class="max-w-2xl text-2xl font-bold md:text-4xl">Wil je contact opnemen?</h2>
                 <a href="contact.html"
-                    class="inline-flex items-center gap-2 rounded-lg px-4 py-2 font-bold achtergrond-roos focus-visible:outline-2 focus-visible:outline-blue-700">
+                    class="inline-flex items-center gap-2 rounded-lg px-4 py-2 font-bold achtergrond-roos focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
                     Neem contact op
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5"
@@ -178,36 +181,34 @@
             <div class="grid grid-cols-1 gap-8 border-t pt-4 sm:grid-cols-3">
                 <div>
                     <p class="font-bold">Rachid Ouarmina</p>
-                    <p class="text-sm">Websites die werken op elk scherm.</p>
+                    <p class="text-sm">Student Systeem- en Netwerkbeheer aan AP Hogeschool.</p>
                 </div>
                 <nav aria-label="Footermenu">
                     <h2 class="mb-2 text-sm">Pagina's</h2>
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html"
-                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Home</a>
+                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Home</a>
                         </li>
                         <li><a href="portofolio.html"
-                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Portfolio</a>
-                        </li>
-                        <li><a href="project-webwiz.html"
-                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Project</a>
+                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Portfolio</a>
                         </li>
                         <li><a href="contact.html"
-                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Contact</a>
+                                class="underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Contact</a>
                         </li>
                     </ul>
                 </nav>
                 <div>
-                    <h2 class="mb-2 text-sm">Contact</h2>
-                    <p><a href="mailto:ouarminarachid@gmail.com"
-                            class="underline focus-visible:outline-2 focus-visible:outline-blue-700">ouarminarachid@gmail.com</a>
-                    </p>
+                    <h2 class="mb-2 text-sm">Projecten</h2>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="project-webwiz.html" class="underline">Bekabelingsplan voor Webwiz</a></li>
+                        <li><a href="project-netbuild-3d.html" class="underline">NetBuild 3D</a></li>
+                    </ul>
                 </div>
             </div>
 
             <div class="flex flex-col gap-2 text-sm sm:flex-row sm:items-center sm:justify-between">
                 <p><small>&copy; <span data-jaar>2026</span> Rachid Ouarmina</small></p>
-                <a href="#top" class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Terug
+                <a href="#top" class="underline focus-visible:outline-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">Terug
                     naar boven</a>
             </div>
         </footer>
