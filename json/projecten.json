@@ -4,14 +4,14 @@
     "samenvatting": "Met een medestudent bekabelde ik het kantoor van Webwiz in Packet Tracer. Ik maakte het patchplan en de aankooplijst.",
     "afbeelding": "images/webwiz-kaart.webp",
     "alt": "Netwerk van het kantoor van Webwiz in Cisco Packet Tracer",
-    "link": "project-1.html"
+    "link": "project-webwiz.html"
   },
   {
-    "titel": "Project 2",
-    "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Grijze afbeelding voor project 2",
-    "link": "project-2.html"
+    "titel": "NetBuild 3D",
+    "samenvatting": "Met drie werkten we een 3D-simulatie uit waarin je zelf een netwerk bouwt. Ik deed het educatieve deel en de mock-up.",
+    "afbeelding": "images/netbuild-kaart.webp",
+    "alt": "Serverruimte in het 3D-spel NetBuild 3D",
+    "link": "project-netbuild-3d.html"
   },
   {
     "titel": "Project 3",

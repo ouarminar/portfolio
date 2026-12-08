@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
+    <script defer src="js/menu.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -40,11 +41,17 @@
                     <li><a href="index.html"
                             class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700">Home</a>
                     </li>
-                    <li><a href="portofolio.html"
+                    <li class="group relative">
+                        <a href="portofolio.html"
                             class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700">Portfolio</a>
-                    </li>
-                    <li><a href="project-1.html"
-                            class="block px-3 py-2 rounded-lg hover:underline focus-visible:outline-2 focus-visible:outline-blue-700">Project</a>
+                        <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
+                            <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                            <li><a href="project-netbuild-3d.html" class="block rounded-lg px-3 py-2 hover:underline">NetBuild 3D</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:underline">Project 6</a></li>
+                        </ul>
                     </li>
                     <li><a href="contact.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg font-bold achtergrond-roos focus-visible:outline-2 focus-visible:outline-blue-700">Contact</a>
@@ -182,7 +189,7 @@
                         <li><a href="portofolio.html"
                                 class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Portfolio</a>
                         </li>
-                        <li><a href="project-1.html"
+                        <li><a href="project-webwiz.html"
                                 class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Project</a>
                         </li>
                         <li><a href="contact.html"

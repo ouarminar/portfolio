@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NetBuild 3D — Rachid Ouarmina</title>
+    <meta name="description"
+        content="NetBuild 3D: het concept van een 3D-simulatie waarin je zelf een netwerk bouwt. Een groepswerk voor Projectvaardigheden, waarin ik het educatieve deel deed.">
+    <link href="https://fonts.googleapis.com/css2?family=Asap+Sharp:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+    <script defer src="js/menu.js"></script>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+
+<body>
+
+    <a href="#inhoud"
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800">
+        Ga naar de inhoud
+    </a>
+
+    <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
+            <a href="index.html" class="flex items-center">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
+            </a>
+            <input type="checkbox" id="menu-knop" class="peer sr-only">
+            <label for="menu-knop"
+                class="cursor-pointer rounded-lg border px-3 py-2 peer-focus-visible:outline-2 md:hidden">Menu</label>
+            <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+                <ul class="flex flex-col md:flex-row md:gap-2">
+                    <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:underline">Home</a></li>
+                    <li class="group relative">
+                        <a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a>
+                        <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
+                            <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                            <li><a href="project-netbuild-3d.html" aria-current="page" class="block rounded-lg px-3 py-2 font-bold achtergrond-roos">NetBuild 3D</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:underline">Project 6</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
+
+            <main id="inhoud" class="flex flex-col gap-12 lg:col-span-3">
+
+                <section class="flex flex-col gap-4">
+
+                    <h1 class="text-2xl font-bold md:text-4xl">NetBuild 3D</h1>
+                    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+                        <ul class="flex flex-wrap gap-2">
+                            <li class="rounded-full border px-3 py-1 text-sm">3D-simulatie</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">Groepswerk</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">Projectvaardigheden</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">2026</li>
+                        </ul>
+                    </div>
+                    <figure class="flex flex-col gap-2">
+                        <img src="images/netbuild-spel-serverruimte.webp"
+                            alt="Twee personages in een 3D-serverruimte met serverkasten, een bureau en een scherm met grafieken"
+                            width="1536" height="804" fetchpriority="high" class="w-full rounded-lg">
+                        <figcaption class="text-sm">De serverruimte in het prototype van NetBuild 3D. Bron: eigen
+                            schermafbeelding.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="flex flex-col gap-4">
+                    <h2 class="text-3xl font-bold">De opdracht</h2>
+                    <p class="max-w-2xl">Voor het vak Projectvaardigheden werkten we met drie als NetG Studios. We
+                        moesten het concept uitwerken van een app: NetBuild 3D, een 3D-simulatie waarin je zelf een
+                        netwerk bouwt. Je loopt door een gebouw, legt kabels en ziet meteen of het netwerk werkt.</p>
+                    <p class="max-w-2xl">De app heeft twee versies. Een educatieve versie voor studenten en een
+                        professionele versie voor bedrijven die hun netwerk willen plannen. Begin december stelden we
+                        alles voor in een presentatie van ongeveer zes minuten.</p>
+                </section>
+
+                <section class="flex flex-col gap-4">
+                    <h2 class="text-3xl font-bold">Aanpak</h2>
+                    <p class="max-w-2xl">We hebben het werk verdeeld. Ik deed het educatieve deel, één medestudent het
+                        professionele deel en de derde legde uit wat het verschil is tussen de twee en hoe ze samenhangen.
+                    </p>
+                    <p class="max-w-2xl">Ik maakte de mock-up van de app en schreef hoe de levels werken. Het idee is
+                        simpel: je begint bij nul en elk level is een beetje moeilijker.</p>
+                    <ol class="flex max-w-2xl list-decimal flex-col gap-2 pl-6">
+                        <li><strong>Beginner:</strong> je start vanaf nul, met duidelijke uitleg.</li>
+                        <li><strong>Medium:</strong> je krijgt een opdracht en vraagt hulp als je vastzit.</li>
+                        <li><strong>Moeilijk:</strong> je bouwt alles zelf, zonder hulp.</li>
+                        <li><strong>Expert:</strong> grote netwerken, als opstap naar echte bedrijven.</li>
+                    </ol>
+                    <p class="max-w-2xl">Het prototype van het spel heb ik met hulp van AI gemaakt. Zo konden we tijdens
+                        de presentatie een echte demo tonen. We volgden een planning in een Gantt-chart en vergaderden
+                        via Teams. Ik schreef ook het derde vergaderverslag.</p>
+                </section>
+
+                <section aria-labelledby="slideshow-titel" class="flex flex-col gap-4">
+                    <h2 id="slideshow-titel" class="text-3xl font-bold">Het werk in beeld</h2>
+                    <div tabindex="0" role="region" aria-label="Afbeeldingen van het project NetBuild 3D"
+                        class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="images/netbuild-mockup-3d.webp"
+                                alt="3D-plattegrond van een kantoor met kamers, toestellen en kabels, met knoppen voor muren, kabels en namen van kamers"
+                                width="1441" height="727" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 1 van 4: mijn mock-up van de app. Bron: eigen
+                                schermafbeelding.</figcaption>
+                        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="images/netbuild-levels.webp"
+                                alt="Slide met de vier levels van de educatieve versie: Beginner, Medium, Moeilijk en Expert"
+                                loading="lazy" width="1536" height="864" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 2 van 4: mijn deel van de presentatie, de levels.
+                                Bron: eigen presentatie.</figcaption>
+                        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="images/netbuild-waarom.webp"
+                                alt="Slide met de titel Waarom NetBuild 3D? en een schermafbeelding van het spel"
+                                loading="lazy" width="1536" height="864" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 3 van 4: waarom we de app maken. Bron: eigen
+                                presentatie.</figcaption>
+                        </figure>
+                        <figure id="dia-4" class="w-full shrink-0 snap-center">
+                            <img src="images/netbuild-planning-gantt.webp"
+                                alt="Gantt-chart met de taken van het project in vier fasen, per persoon en per datum"
+                                loading="lazy" width="1536" height="1024" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 4 van 4: onze planning in Excel. Bron: eigen
+                                schermafbeelding.</figcaption>
+                        </figure>
+                    </div>
+                    <nav aria-label="Kies een afbeelding" class="flex justify-center gap-2">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>1</a>
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>2</a>
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>3</a>
+                        <a href="#dia-4" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>4</a>
+                    </nav>
+                </section>
+
+                <section class="flex flex-col gap-4">
+                    <h2 class="text-3xl font-bold">Resultaat</h2>
+                    <blockquote class="max-w-2xl rounded-lg p-4 text-2xl font-bold achtergrond-roos">
+                        <p>"We hebben alles op tijd ingediend. Eigenlijk moesten we enkel een concept voorstellen, maar we
+                            hebben de app ook echt gemaakt. Onze leerkracht vond dat heel origineel en was er
+                            erg tevreden over. Daar waren we blij om. Het gaf ons zin om verder te werken aan het idee."</p>
+                    </blockquote>
+                </section>
+
+                <nav aria-label="Andere projecten" class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <a href="project-webwiz.html" class="flex h-32 flex-col justify-between rounded-lg p-4 achtergrond-roos">
+                        <span class="text-sm">Vorig project</span>
+                        <span class="font-bold">Bekabelingsplan voor Webwiz</span>
+                    </a>
+                    <a href="project-3.html"
+                        class="flex h-32 flex-col items-end justify-between rounded-lg p-4 achtergrond-zwart">
+                        <span class="text-sm">Volgend project</span>
+                        <span class="font-bold">Project 3</span>
+                    </a>
+                </nav>
+
+            </main>
+
+            <aside class="flex flex-col gap-4">
+                <section class="flex flex-col gap-4 rounded-lg p-4 achtergrond-roos">
+                    <h2 class="text-xl font-bold">Projectinfo</h2>
+                    <dl class="grid grid-cols-2 gap-4 border-t pt-4">
+                        <div class="col-span-2">
+                            <dt class="text-sm">Vak</dt>
+                            <dd class="font-bold">Projectvaardigheden</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm">Jaar</dt>
+                            <dd class="font-bold">2026</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm">Mijn rol</dt>
+                            <dd class="font-bold">Educatief deel en mock-up</dd>
+                        </div>
+                        <div>
+                            <dt class="text-sm">Tools</dt>
+                            <dd class="font-bold">PowerPoint, Excel, Teams</dd>
+                        </div>
+                    </dl>
+                </section>
+                <nav aria-label="Alle projecten" class="flex flex-col gap-2">
+                    <h2 class="text-xl font-bold">Alle projecten</h2>
+                    <ul class="flex flex-col gap-1 border-t pt-2">
+                        <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                        <li><a href="project-netbuild-3d.html" aria-current="page" class="block rounded-lg px-3 py-2 font-bold achtergrond-zwart">NetBuild 3D</a></li>
+                        <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
+                        <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
+                        <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
+                        <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:underline">Project 6</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+        </div>
+
+        <footer class="mt-12 flex flex-col gap-8 rounded-t-4xl p-6 sm:p-8 achtergrond-zwart">
+            <section class="flex flex-col items-start gap-4">
+                <h2 class="max-w-2xl text-2xl font-bold md:text-4xl">Wil je contact opnemen?</h2>
+                <a href="contact.html"
+                    class="inline-flex items-center gap-2 rounded-lg px-4 py-2 font-bold achtergrond-roos">
+                    Neem contact op
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5"
+                        aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                    </svg>
+                </a>
+            </section>
+
+            <div class="grid grid-cols-1 gap-8 border-t pt-4 sm:grid-cols-3">
+                <div>
+                    <p class="font-bold">Rachid Ouarmina</p>
+                    <p class="text-sm">Websites die werken op elk scherm.</p>
+                </div>
+                <nav aria-label="Footermenu">
+                    <h2 class="mb-2 text-sm">Pagina's</h2>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="index.html" class="underline">Home</a></li>
+                        <li><a href="portofolio.html" class="underline">Portfolio</a></li>
+                        <li><a href="project-webwiz.html" class="underline">Project</a></li>
+                        <li><a href="contact.html" class="underline">Contact</a></li>
+                    </ul>
+                </nav>
+                <div>
+                    <h2 class="mb-2 text-sm">Contact</h2>
+                    <p><a href="mailto:ouarminarachid@gmail.com" class="underline">ouarminarachid@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-2 text-sm sm:flex-row sm:items-center sm:justify-between">
+                <p><small>&copy; <span data-jaar>2026</span> Rachid Ouarmina</small></p>
+                <a href="#top" class="underline">Terug naar boven</a>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

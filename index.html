@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
+    <script defer src="js/menu.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -34,8 +35,17 @@
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg font-bold achtergrond-roos">Home</a></li>
-                    <li><a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a></li>
-                    <li><a href="project-1.html" class="block px-3 py-2 rounded-lg hover:underline">Project</a></li>
+                    <li class="group relative">
+                        <a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a>
+                        <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
+                            <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                            <li><a href="project-netbuild-3d.html" class="block rounded-lg px-3 py-2 hover:underline">NetBuild 3D</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
+                            <li><a href="project-6.html" class="block rounded-lg px-3 py-2 hover:underline">Project 6</a></li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
                 </ul>
             </nav>
@@ -96,32 +106,32 @@
                         <article
                             class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-3 achtergrond-roos bg-[url(../images/webwiz-kaart.webp)] bg-cover bg-center">
                             <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-1.html">Bekabelingsplan voor Webwiz</a></h3>
+                                    href="project-webwiz.html">Bekabelingsplan voor Webwiz</a></h3>
+                        </article>
+                        <article
+                            class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-2 achtergrond-roos bg-[url(../images/netbuild-kaart.webp)] bg-cover bg-center">
+                            <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
+                                    href="project-netbuild-3d.html">NetBuild 3D</a></h3>
                         </article>
                         <article
                             class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-2 achtergrond-roos bg-[url(../images/placeholder.png)] bg-cover bg-center">
                             <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-2.html">Projecttitel 2</a></h3>
-                        </article>
-                        <article
-                            class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-2 achtergrond-roos bg-[url(../images/placeholder.png)] bg-cover bg-center">
-                            <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-3.html">Projecttitel 3</a></h3>
+                                    href="project-3.html">Project 3</a></h3>
                         </article>
                         <article
                             class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-3 achtergrond-roos bg-[url(../images/placeholder.png)] bg-cover bg-center">
                             <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-4.html">Projecttitel 4</a></h3>
+                                    href="project-4.html">Project 4</a></h3>
                         </article>
                         <article
                             class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-3 achtergrond-roos bg-[url(../images/placeholder.png)] bg-cover bg-center">
                             <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-5.html">Projecttitel 5</a></h3>
+                                    href="project-5.html">Project 5</a></h3>
                         </article>
                         <article
                             class="flex h-64 flex-col items-start justify-between rounded-lg p-4 lg:col-span-2 achtergrond-roos bg-[url(../images/placeholder.png)] bg-cover bg-center">
                             <h3 class="rounded-lg px-3 py-1 font-bold achtergrond-beige"><a
-                                    href="project-6.html">Projecttitel 6</a></h3>
+                                    href="project-6.html">Project 6</a></h3>
                         </article>
                     </div>
                 </section>
@@ -197,7 +207,7 @@
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html" class="underline">Home</a></li>
                         <li><a href="portofolio.html" class="underline">Portfolio</a></li>
-                        <li><a href="project-1.html" class="underline">Project</a></li>
+                        <li><a href="project-webwiz.html" class="underline">Project</a></li>
                         <li><a href="contact.html" class="underline">Contact</a></li>
                     </ul>
                 </nav>

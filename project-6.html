@@ -4,13 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projectdetail 2 — Rachid Ouarmina</title>
+    <title>Project 6 — Rachid Ouarmina</title>
     <meta name="description"
-        content="Bekijk het project van Rachid Ouarmina in detail: wat het is, hoe ik het maakte en wat ik ervan leerde.">
+        content="Project 6 van Rachid Ouarmina. De nieuwste projecten komen weldra online.">
     <link href="https://fonts.googleapis.com/css2?family=Asap+Sharp:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/script.js"></script>
+    <script defer src="js/menu.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
@@ -33,9 +34,17 @@
             <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:underline">Home</a></li>
-                    <li><a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a></li>
-                    <li><a href="project-1.html" aria-current="page"
-                            class="block px-3 py-2 rounded-lg font-bold achtergrond-roos">Project</a></li>
+                    <li class="group relative">
+                        <a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a>
+                        <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
+                            <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                            <li><a href="project-netbuild-3d.html" class="block rounded-lg px-3 py-2 hover:underline">NetBuild 3D</a></li>
+                            <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
+                            <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
+                            <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
+                            <li><a href="project-6.html" aria-current="page" class="block rounded-lg px-3 py-2 font-bold achtergrond-roos">Project 6</a></li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
                 </ul>
             </nav>
@@ -43,84 +52,34 @@
 
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
 
-            <main class="flex flex-col gap-12 lg:col-span-3">
+            <main id="inhoud" class="flex flex-col gap-12 lg:col-span-3">
 
                 <section class="flex flex-col gap-4">
-
-                    <h1 class="text-2xl font-bold md:text-4xl">Projecttitel 6</h1>
-                    <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-                        <ul class="flex flex-wrap gap-2">
-                            <li class="rounded-full border px-3 py-1 text-sm">Website</li>
-                            <li class="rounded-full border px-3 py-1 text-sm">2026</li>
-                        </ul>
-                    </div>
-                    <img src="images/placeholder.png" alt="Hoofdafbeelding van het project" width="1200"
-                        height="800" class="h-64 w-full rounded-lg object-cover md:h-96">
-                </section>
-
-                <section class="flex flex-col gap-4">
-                    <h2 class="text-3xl font-bold">De opdracht</h2>
-                    <p class="max-w-2xl">Beschrijving van de opdracht</p>
-                    <img src="images/placeholder.png" alt="Schets of onderzoek van het project" width="1200"
-                        height="800" class="h-64 w-full rounded-lg object-cover md:h-96">
-                </section>
-
-                <section class="flex flex-col gap-4">
-                    <h2 class="text-3xl font-bold">Aanpak</h2>
-                    <p class="max-w-2xl">Beschrijving over de aanpak</p>
-                    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                        <img src="images/placeholder.png" alt="Eerste beeld van de aanpak" width="1200"
-                            height="800" class="aspect-video w-full rounded-lg object-cover">
-                        <img src="images/placeholder.png" alt="Tweede beeld van de aanpak" width="1200"
-                            height="800" class="aspect-video w-full rounded-lg object-cover">
-                    </div>
-                </section>
-
-                <section class="flex flex-col gap-4">
-                    <h2 class="text-3xl font-bold">Resultaat</h2>
-                    <blockquote class="max-w-2xl rounded-lg p-4 text-2xl font-bold achtergrond-roos">
-                        <p>"Beschrijving van het resultaat en mening"</p>
-                    </blockquote>
+                    <h1 class="text-2xl font-bold md:text-4xl">Project 6</h1>
+                    <p class="max-w-2xl">De nieuwste projecten komen weldra online.</p>
+                    <p><a href="portofolio.html" class="underline">Terug naar het portfolio</a></p>
                 </section>
 
                 <nav aria-label="Andere projecten" class="grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <a href="project-5.html" class="flex h-32 flex-col justify-between rounded-lg p-4 achtergrond-roos">
                         <span class="text-sm">Vorig project</span>
-                        <span class="font-bold">Projecttitel 5</span>
+                        <span class="font-bold">Project 5</span>
                     </a>
-                    <a href="project-1.html"
+                    <a href="project-webwiz.html"
                         class="flex h-32 flex-col items-end justify-between rounded-lg p-4 achtergrond-zwart">
                         <span class="text-sm">Volgend project</span>
-                        <span class="font-bold">Projecttitel 1</span>
+                        <span class="font-bold">Bekabelingsplan voor Webwiz</span>
                     </a>
                 </nav>
 
             </main>
 
             <aside class="flex flex-col gap-4">
-                <section class="flex flex-col gap-4 rounded-lg p-4 achtergrond-roos">
-                    <h2 class="text-xl font-bold">Projectinfo</h2>
-                    <dl class="grid grid-cols-2 gap-4 border-t pt-4">
-                        <div>
-                            <dt class="text-sm">Opdracht</dt>
-                            <dd class="font-bold">[Opdracht]</dd>
-                        </div>
-                        <div>
-                            <dt class="text-sm">Jaar</dt>
-                            <dd class="font-bold">2026</dd>
-                        </div>
-                        <div>
-                            <dt class="text-sm">Tools</dt>
-                            <dd class="font-bold">HTML, Tailwind</dd>
-                        </div>
-                    </dl>
-                    
-                </section>
                 <nav aria-label="Alle projecten" class="flex flex-col gap-2">
                     <h2 class="text-xl font-bold">Alle projecten</h2>
                     <ul class="flex flex-col gap-1 border-t pt-2">
-                        <li><a href="project-1.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
-                        <li><a href="project-2.html" class="block rounded-lg px-3 py-2 hover:underline">Project 2</a></li>
+                        <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
+                        <li><a href="project-netbuild-3d.html" class="block rounded-lg px-3 py-2 hover:underline">NetBuild 3D</a></li>
                         <li><a href="project-3.html" class="block rounded-lg px-3 py-2 hover:underline">Project 3</a></li>
                         <li><a href="project-4.html" class="block rounded-lg px-3 py-2 hover:underline">Project 4</a></li>
                         <li><a href="project-5.html" class="block rounded-lg px-3 py-2 hover:underline">Project 5</a></li>
@@ -156,7 +115,7 @@
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html" class="underline">Home</a></li>
                         <li><a href="portofolio.html" class="underline">Portfolio</a></li>
-                        <li><a href="project-1.html" class="underline">Project</a></li>
+                        <li><a href="project-webwiz.html" class="underline">Project</a></li>
                         <li><a href="contact.html" class="underline">Contact</a></li>
                     </ul>
                 </nav>
