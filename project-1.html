@@ -4,12 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projectdetail — Rachid Ouarmina</title>
+    <title>Bekabelingsplan voor Webwiz — Rachid Ouarmina</title>
     <meta name="description"
-        content="Bekijk het project van Rachid Ouarmina in detail: wat het is, hoe ik het maakte en wat ik ervan leerde.">
+        content="Bekabelingsplan voor het kantoor van Webwiz in Cisco Packet Tracer, met een patchplan in Excel en een aankooplijst. Een duo-opdracht voor Datacom en Netwerken.">
     <link href="https://fonts.googleapis.com/css2?family=Asap+Sharp:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 
 <body>
@@ -22,7 +25,7 @@
     <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
             <a href="index.html" class="flex items-center">
-                <img src="images/logo_naam.png" alt="logo" class="h-20 w-48 object-contain">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
@@ -31,7 +34,7 @@
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:underline">Home</a></li>
                     <li><a href="portofolio.html" class="block px-3 py-2 rounded-lg hover:underline">Portfolio</a></li>
-                    <li><a href="project.html" aria-current="page"
+                    <li><a href="project-1.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg font-bold achtergrond-roos">Project</a></li>
                     <li><a href="contact.html" class="block px-3 py-2 rounded-lg hover:underline">Contact</a></li>
                 </ul>
@@ -40,43 +43,147 @@
 
         <div class="grid grid-cols-1 items-start gap-8 lg:grid-cols-4">
 
-            <main class="flex flex-col gap-12 lg:col-span-3">
+            <main id="inhoud" class="flex flex-col gap-12 lg:col-span-3">
 
                 <section class="flex flex-col gap-4">
 
-                    <h1 class="text-2xl font-bold md:text-4xl">Projecttitel 1</h1>
+                    <h1 class="text-2xl font-bold md:text-4xl">Bekabelingsplan voor Webwiz</h1>
                     <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
                         <ul class="flex flex-wrap gap-2">
-                            <li class="rounded-full border px-3 py-1 text-sm">Website</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">Packet Tracer</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">Excel</li>
+                            <li class="rounded-full border px-3 py-1 text-sm">Duo-opdracht</li>
                             <li class="rounded-full border px-3 py-1 text-sm">2026</li>
                         </ul>
                     </div>
-                    <img src="images/placeholder.png" alt="Hoofdafbeelding van het project" width="1200"
-                        height="800" class="h-64 w-full rounded-lg object-cover md:h-96">
+                    <figure class="flex flex-col gap-2">
+                        <img src="images/webwiz-netwerk-packet-tracer.webp"
+                            alt="Grondplan van het kantoor van Webwiz in Cisco Packet Tracer, met pc's, IP-telefoons, printers, access points en wall mounts, verbonden met de Main Wiring Closet"
+                            width="1200" height="647" fetchpriority="high" class="w-full rounded-lg">
+                        <figcaption class="text-sm">Het netwerk in Packet Tracer. Bron: eigen
+                            schermafbeelding.</figcaption>
+                    </figure>
                 </section>
 
                 <section class="flex flex-col gap-4">
                     <h2 class="text-3xl font-bold">De opdracht</h2>
-                    <p class="max-w-2xl">Beschrijving van de opdracht</p>
-                    <img src="images/placeholder.png" alt="Schets of onderzoek van het project" width="1200"
-                        height="800" class="h-64 w-full rounded-lg object-cover md:h-96">
+                    <p class="max-w-2xl">Voor Datacom &amp; Netwerken kregen we het grondplan van het kantoor van
+                        Webwiz. Het gebouw was nog leeg. We moesten zelf kiezen waar de aansluitingen komen, alles
+                        verbinden in Packet Tracer en een lijst maken van wat het bedrijf moet kopen. Ik deed dit samen
+                        met een medestudent.</p>
                 </section>
 
                 <section class="flex flex-col gap-4">
                     <h2 class="text-3xl font-bold">Aanpak</h2>
-                    <p class="max-w-2xl">Beschrijving over de aanpak</p>
-                    <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-                        <img src="images/placeholder.png" alt="Eerste beeld van de aanpak" width="1200"
-                            height="800" class="aspect-video w-full rounded-lg object-cover">
-                        <img src="images/placeholder.png" alt="Tweede beeld van de aanpak" width="1200"
-                            height="800" class="aspect-video w-full rounded-lg object-cover">
+                    <p class="max-w-2xl">We hebben het werk verdeeld. Mijn medestudent deed de rack layout, ik deed het
+                        patchplan in Excel en de aankooplijst.</p>
+                    <p class="max-w-2xl">In mijn patchplan staat elke kabel: van welke wall mount naar welk patchpaneel,
+                        en op welke poort van de switch. Ik heb dezelfde namen gebruikt als in Packet Tracer. Zo vind je
+                        alles makkelijk terug.</p>
+                    <p class="max-w-2xl">Het moeilijkste was alles goed verbinden, zodat de toestellen elkaar ook echt
+                        bereiken. Eén kabel op de verkeerde poort en het werkt al niet meer. Voor de aankooplijst moest
+                        ik goed nadenken over wat we nodig hebben. Bij de kabels heb ik 15 % extra gerekend, want je wil
+                        niet halverwege zonder kabel zitten.</p>
+
+                    <table class="w-full max-w-2xl text-left">
+                        <caption class="mb-2 text-left font-bold">Wat kost het netwerk van Webwiz?</caption>
+                        <thead>
+                            <tr class="border-b">
+                                <th scope="col" class="py-2">Onderdeel</th>
+                                <th scope="col" class="py-2 text-right">Prijs (incl. btw)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <th scope="row" class="py-2 font-normal">Switches, router en access points</th>
+                                <td class="py-2 text-right">7.375,00 €</td>
+                            </tr>
+                            <tr class="border-b">
+                                <th scope="row" class="py-2 font-normal">Rack en toebehoren</th>
+                                <td class="py-2 text-right">1.433,59 €</td>
+                            </tr>
+                            <tr class="border-b">
+                                <th scope="row" class="py-2 font-normal">Kabels</th>
+                                <td class="py-2 text-right">1.789,70 €</td>
+                            </tr>
+                            <tr class="border-b">
+                                <th scope="row" class="py-2 font-normal">Gereedschap</th>
+                                <td class="py-2 text-right">124,49 €</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th scope="row" class="py-2">Totaal</th>
+                                <td class="py-2 text-right font-bold">10.722,78 €</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                    <p class="max-w-2xl text-sm">De pc's, telefoons, printers en servers zitten er niet bij, die had
+                        het bedrijf al.</p>
+                </section>
+
+                <section aria-labelledby="slideshow-titel" class="flex flex-col gap-4">
+                    <h2 id="slideshow-titel" class="text-3xl font-bold">Het werk in beeld</h2>
+                    <div tabindex="0" role="region" aria-label="Schermafbeeldingen van het project Webwiz"
+                        class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-lg border motion-reduce:scroll-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                        <figure id="dia-1" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-grondplan-opdracht.webp"
+                                alt="Leeg grondplan van het kantoor van Webwiz met kantoren, een vergaderzaal, een receptie en de Main Wiring Closet"
+                                width="970" height="545" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 1 van 6: het grondplan dat we kregen. Bron: opdracht
+                                Datacom &amp; Netwerken, AP Hogeschool.</figcaption>
+                        </figure>
+                        <figure id="dia-2" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-netwerk-packet-tracer.webp"
+                                alt="Hetzelfde grondplan in Packet Tracer, nu met alle toestellen en kabels"
+                                loading="lazy" width="1200" height="647" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 2 van 6: het kantoor na ons werk. Bron: eigen
+                                schermafbeelding, Packet Tracer.</figcaption>
+                        </figure>
+                        <figure id="dia-3" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-rack-bekabeling.webp"
+                                alt="Rack in Packet Tracer met vier patchpanelen en vier switches, verbonden met gele, rode en groene patchkabels"
+                                loading="lazy" width="750" height="720" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 3 van 6: de rack in de Main Wiring Closet. Bron: eigen
+                                schermafbeelding, Packet Tracer.</figcaption>
+                        </figure>
+                        <figure id="dia-4" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-patchplan-excel.webp"
+                                alt="Uitlegblad van het patchplan in Excel met de naamgeving en de indeling per patchpaneel en switch"
+                                loading="lazy" width="1200" height="596" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 4 van 6: mijn patchplan in Excel. Bron: eigen
+                                schermafbeelding.</figcaption>
+                        </figure>
+                        <figure id="dia-5" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-aankooplijst.webp"
+                                alt="Aankooplijst met switches, router, access points, rack, patchpanelen en kabels, met aantal en prijs"
+                                loading="lazy" width="1130" height="887" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 5 van 6: mijn aankooplijst. Bron: eigen
+                                schermafbeelding.</figcaption>
+                        </figure>
+                        <figure id="dia-6" class="w-full shrink-0 snap-center">
+                            <img src="images/webwiz-rack-layout.webp"
+                                alt="Tabel met de plaats van elk toestel in de rack, van U27 bovenaan tot U1 onderaan"
+                                loading="lazy" width="795" height="846" class="aspect-video w-full bg-white object-contain">
+                            <figcaption class="p-3 text-sm">Dia 6 van 6: de rack layout van mijn medestudent. Bron:
+                                eigen schermafbeelding.</figcaption>
+                        </figure>
                     </div>
+                    <nav aria-label="Kies een afbeelding" class="flex justify-center gap-2">
+                        <a href="#dia-1" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>1</a>
+                        <a href="#dia-2" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>2</a>
+                        <a href="#dia-3" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>3</a>
+                        <a href="#dia-4" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>4</a>
+                        <a href="#dia-5" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>5</a>
+                        <a href="#dia-6" class="flex size-10 items-center justify-center rounded-full font-bold achtergrond-roos hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"><span class="sr-only">Dia </span>6</a>
+                    </nav>
                 </section>
 
                 <section class="flex flex-col gap-4">
                     <h2 class="text-3xl font-bold">Resultaat</h2>
                     <blockquote class="max-w-2xl rounded-lg p-4 text-2xl font-bold achtergrond-roos">
-                        <p>"Beschrijving van het resultaat en mening"</p>
+                        <p>"Dit is echt precies werk. Als je te snel gaat, kan het heel duur worden. Daarom zou ik een
+                            echt netwerk eerst in een simulator testen. Dan ben ik zeker van het resultaat."</p>
                     </blockquote>
                 </section>
 
@@ -99,19 +206,22 @@
                     <h2 class="text-xl font-bold">Projectinfo</h2>
                     <dl class="grid grid-cols-2 gap-4 border-t pt-4">
                         <div>
-                            <dt class="text-sm">Opdracht</dt>
-                            <dd class="font-bold">[Opdracht]</dd>
+                            <dt class="text-sm">Vak</dt>
+                            <dd class="font-bold">Datacom &amp; Netwerken</dd>
                         </div>
                         <div>
                             <dt class="text-sm">Jaar</dt>
                             <dd class="font-bold">2026</dd>
                         </div>
                         <div>
+                            <dt class="text-sm">Mijn rol</dt>
+                            <dd class="font-bold">Patchplan en aankooplijst</dd>
+                        </div>
+                        <div>
                             <dt class="text-sm">Tools</dt>
-                            <dd class="font-bold">HTML, Tailwind</dd>
+                            <dd class="font-bold">Packet Tracer, Excel</dd>
                         </div>
                     </dl>
-                    
                 </section>
                 <a href="portofolio.html" class="flex h-32 items-end rounded-lg p-4 font-bold achtergrond-zwart">Meer
                     projecten
@@ -156,7 +266,7 @@
             </div>
 
             <div class="flex flex-col gap-2 text-sm sm:flex-row sm:items-center sm:justify-between">
-                <p>&copy; 2026 Rachid Ouarmina</p>
+                <p><small>&copy; <span data-jaar>2026</span> Rachid Ouarmina</small></p>
                 <a href="#top" class="underline">Terug naar boven</a>
             </div>
         </footer>

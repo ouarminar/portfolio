@@ -10,6 +10,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Asap+Sharp:wght@400;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/script.js"></script>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
         integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
     <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
@@ -27,7 +30,7 @@
     <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
             <a href="index.html" class="flex items-center focus-visible:outline-2 focus-visible:outline-blue-700">
-                <img src="images/logo_naam.png" alt="logo" class="h-20 w-48 object-contain">
+                <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain">
             </a>
             <input type="checkbox" id="menu-knop" class="peer sr-only">
             <label for="menu-knop"
@@ -141,7 +144,7 @@
                 <dl class="grid grid-cols-2 gap-4 border-t pt-4 lg:grid-cols-1">
                     <div>
                         <dt class="text-sm">Locatie</dt>
-                        <dd class="font-bold">[Belgïe, Beveren]</dd>
+                        <dd class="font-bold">België, Beveren</dd>
                     </div>
                 </dl>
                 <h2 class="mt-12 font-bold">Hier vind je me</h2>
@@ -196,7 +199,7 @@
             </div>
 
             <div class="flex flex-col gap-2 text-sm sm:flex-row sm:items-center sm:justify-between">
-                <p>&copy; 2026 Rachid Ouarmina</p>
+                <p><small>&copy; <span data-jaar>2026</span> Rachid Ouarmina</small></p>
                 <a href="#top" class="underline focus-visible:outline-2 focus-visible:outline-blue-700">Terug
                     naar boven</a>
             </div>

@@ -1,9 +1,9 @@
 [
   {
-    "titel": "Project 1",
-    "samenvatting": "De nieuwste projecten komen weldra online.",
-    "afbeelding": "images/placeholder.png",
-    "alt": "Grijze afbeelding voor project 1",
+    "titel": "Bekabelingsplan voor Webwiz",
+    "samenvatting": "Met een medestudent bekabelde ik het kantoor van Webwiz in Packet Tracer. Ik maakte het patchplan en de aankooplijst.",
+    "afbeelding": "images/webwiz-kaart.webp",
+    "alt": "Netwerk van het kantoor van Webwiz in Cisco Packet Tracer",
     "link": "project-1.html"
   },
   {
