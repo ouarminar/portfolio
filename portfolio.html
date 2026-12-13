@@ -7,13 +7,13 @@
     <title>Portfolio — projecten van Rachid Ouarmina</title>
     <meta name="description"
         content="Een overzicht van de projecten van Rachid Ouarmina, student systeem- en netwerkbeheer. Klik door voor meer uitleg per project.">
-    <link rel="canonical" href="https://rachid-ouarmina.netlify.app/portofolio.html">
+    <link rel="canonical" href="https://rachid-ouarmina.netlify.app/portfolio.html">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="nl_BE">
     <meta property="og:site_name" content="Rachid Ouarmina">
     <meta property="og:title" content="Mijn projecten — Rachid Ouarmina">
     <meta property="og:description" content="Projecten uit mijn opleiding, met wat ik zelf deed.">
-    <meta property="og:url" content="https://rachid-ouarmina.netlify.app/portofolio.html">
+    <meta property="og:url" content="https://rachid-ouarmina.netlify.app/portfolio.html">
     <meta property="og:image" content="https://rachid-ouarmina.netlify.app/images/delen-1200x630.jpg">
     <meta property="og:image:alt" content="Logo van Rachid Ouarmina met de tekst: student Systeem- en Netwerkbeheer aan AP Hogeschool">
     <meta name="twitter:card" content="summary_large_image">
@@ -24,8 +24,11 @@
     <script defer src="js/menu.js"></script>
     <script defer src="js/dark-mode.js"></script>
     <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <script defer src="js/portofolio.js"></script>
+    <meta name="theme-color" content="#EFFFC8" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#100B00" media="(prefers-color-scheme: dark)">
+    <script defer src="js/portfolio.js"></script>
 </head>
 
 <body>
@@ -35,7 +38,7 @@
         Ga naar de inhoud
     </a>
 
-    <div id="top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div id="top" class="mx-auto max-w-6xl px-4">
         <header class="flex flex-col gap-4 py-4 md:flex-row md:items-center md:justify-between">
             <a href="index.html" class="flex items-center">
                 <img src="images/logo-naam.webp" alt="logo" width="400" height="133" class="h-20 w-48 object-contain dark:rounded-lg dark:bg-[#EFFFC8]">
@@ -47,7 +50,7 @@
                 <ul class="flex flex-col md:flex-row md:gap-2">
                     <li><a href="index.html" class="block px-3 py-2 rounded-lg hover:underline">Home</a></li>
                     <li class="group relative">
-                        <a href="portofolio.html" aria-current="page"
+                        <a href="portfolio.html" aria-current="page"
                             class="block px-3 py-2 rounded-lg font-bold achtergrond-roos">Portfolio</a>
                         <ul class="absolute right-0 top-full z-10 hidden min-w-56 rounded-lg border p-2 shadow group-hover:block group-focus-within:block achtergrond-beige">
                             <li><a href="project-webwiz.html" class="block rounded-lg px-3 py-2 hover:underline">Bekabelingsplan voor Webwiz</a></li>
@@ -69,12 +72,8 @@
 
             <main id="inhoud" class="flex flex-col gap-8 lg:col-span-3">
 
-                <section class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-                    <h1 class="text-2xl font-bold md:text-4xl">Portfolio
-                    </h1>
-                </section>
-
                 <section class="flex flex-col gap-6">
+                    <h1 class="text-2xl font-bold md:text-4xl">Portfolio</h1>
                     <p id="melding" role="status">Projecten laden…</p>
                     <div id="lijst" class="grid grid-cols-1 gap-6 lg:grid-cols-2"></div>
                     <noscript>
@@ -152,7 +151,7 @@
                     <h2 class="mb-2 text-sm">Pagina's</h2>
                     <ul class="flex flex-col gap-2">
                         <li><a href="index.html" class="underline">Home</a></li>
-                        <li><a href="portofolio.html" class="underline">Portfolio</a></li>
+                        <li><a href="portfolio.html" class="underline">Portfolio</a></li>
                         <li><a href="contact.html" class="underline">Contact</a></li>
                     </ul>
                 </nav>
